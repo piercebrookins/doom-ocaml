@@ -1,0 +1,39 @@
+(library
+ (name doomport)
+ (modules byte_read doom_error fixed gfx input level map_data mobj_info random render_math sound tables texture_info wad))
+
+(library
+ (name doomport_sdl)
+ (modules sdl)
+ (foreign_stubs
+  (language c)
+  (names sdl_bindings)
+  (flags -I/opt/homebrew/include -I/opt/homebrew/include/SDL2))
+ (c_library_flags -L/opt/homebrew/lib -lSDL2))
+
+(executable
+ (name cli)
+ (public_name doom-ocaml)
+ (modes byte exe)
+ (modules cli)
+ (libraries doomport doomport_sdl))
+
+(executable
+ (name sdl_probe)
+ (modes byte exe)
+ (modules sdl_probe)
+ (libraries doomport_sdl))
+
+(executable
+ (name info_cli)
+ (public_name doom-ocaml-info)
+ (modes byte exe)
+ (modules info_cli)
+ (libraries doomport))
+
+(executable
+ (name web_gui)
+ (public_name doom-ocaml-web-gui)
+ (modes byte)
+ (modules web_gui)
+ (libraries doomport))

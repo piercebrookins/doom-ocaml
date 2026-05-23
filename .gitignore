@@ -1,0 +1,40 @@
+/_build/
+/_opam/
+*.install
+*.cmi
+*.cmo
+*.cmx
+*.cmt
+*.cmti
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+Thumbs.db
+
+# Local IWAD/PWAD files. Do not redistribute commercial Doom data.
+*.wad
+*.WAD
+*.pk3
+*.PK3
+
+# Generated local artifacts.
+doom-ocaml-web-gui.html
+doomport-web-gui.html
+*.mid
+compile_commands.json
+/output/
+/.playwright-cli/
+/.upstream-doom-git-backup/
+/docs/PROGRESS.md
+
+# Editor/OS noise.
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Historical metadata from the original Doom source archive.
+CVS/

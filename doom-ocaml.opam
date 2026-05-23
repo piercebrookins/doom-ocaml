@@ -1,0 +1,19 @@
+opam-version: "2.0"
+synopsis: "Experimental OCaml Doom engine port"
+description: """
+Doom-OCaml is an experimental OCaml port of the original id Software Doom source,
+with WAD parsing, gameplay parity fixtures, and a browser-exported playable GUI.
+"""
+maintainer: "Pierce"
+authors: ["Pierce"]
+license: "GPL-2.0-only"
+homepage: "https://github.com/pierce/doom-ocaml"
+bug-reports: "https://github.com/pierce/doom-ocaml/issues"
+dev-repo: "git+https://github.com/pierce/doom-ocaml.git"
+depends: [
+  "ocaml" {>= "5.0"}
+  "dune" {>= "3.0"}
+]
+build: [
+  ["dune" "build" "-p" name]
+]

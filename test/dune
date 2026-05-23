@@ -1,0 +1,8 @@
+(executable
+ (name test_core)
+ (modes byte)
+ (libraries doomport))
+
+(rule
+ (alias runtest)
+ (action (run ocamlrun %{exe:test_core.bc})))
